@@ -1,0 +1,127 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* App container */
+.App {
+  min-height: 100vh;
+  background-color: #f9fafb;
+  color: #333;
+}
+
+/* Navbar styling */
+nav {
+  background-color: #ffea00;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: space-between;
+  max-width: 900px;
+
+}
+
+nav h1 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  max-width: 900px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1rem;
+  font-weight: 500;
+}
+
+
+
+/* Page content area */
+.pages {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Home page content */
+.home {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Datadetails.css - minimal, clean card style */
+.details {
+  max-width: 820px;
+  margin: 10px auto;
+  padding: 12px 16px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  border: 1px solid rgba(0,0,0,0.06);
+  background: #ffffff;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #111827;
+}
+
+.details h3 {
+  margin: 0 0 8px 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.details p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  color: #374151;
+}
+
+/* small responsive tweak */
+@media (min-width: 768px) {
+  .details {
+    margin: 12px;
+  }
+}
+
+
+.form {
+  position: absolute;   /* allows free placement on page */
+  top: 20px;             /* distance from top */
+  right: 20px;           /* distance from right */
+  width: 300px;          /* optional: control form width */
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+}
+
+form input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 5px;
+}
+
+form button {
+  margin-top: 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+form button:hover {
+  background: #0056b3;
+}
